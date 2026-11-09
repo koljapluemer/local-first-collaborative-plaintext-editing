@@ -11,7 +11,7 @@ Share a local Typst or Markdown project folder through a link and edit it togeth
 
 ```sh
 just dev       # server on :1234 + web editor on :5173
-just markdown-dev # server on :1234 + Markdown editor on :5174
+just markdown-dev # server on :1234 + Markdown editor on :5175
 just desktop   # Tauri app
 just test
 just deploy    # build server + both editors and run them on your host (doc/deploy.md)

@@ -1,7 +1,7 @@
 # Markdown editor
 
 ```sh
-just markdown-dev # sync server on :1234, editor on :5174
+just markdown-dev # sync server on :1234, editor on :5175
 ```
 
 Each project is a folder with one selected `.md` or `.markdown` entry. New projects contain `document.md` and `styles.css`; supporting text files, images and videos use the same file menu and local-first synchronization as Typst projects.

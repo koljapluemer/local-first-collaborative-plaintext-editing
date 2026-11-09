@@ -7,6 +7,8 @@ just desktop   # dev window
 just build     # includes the bundle in desktop-manager/src-tauri/target/release/bundle/
 ```
 
+`just desktop` needs port 5174 for its Vite dev server and stops with an error if another process is using it. The port is fixed because sync state is stored per origin.
+
 Linux needs the usual Tauri dependencies (webkit2gtk-4.1, libsoup-3).
 
 ## Usage
